@@ -20,6 +20,10 @@
           <h4>Dados da avaliação</h4>
           <button>baixar</button>
         </a>
+        <a href="https://go.ok.org.br/odicidades-guia" target="blank" class="card w-full md:3/12">
+          <h4>Guia de Aplicação</h4>
+          <button>baixar</button>
+        </a>
       </div>
     </div>
   </section>
